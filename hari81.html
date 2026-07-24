@@ -1,0 +1,14 @@
+<!-- srcset untuk resolusi berbeda -->
+<img srcset="small.jpg 480w, medium.jpg 800w, large.jpg 1200w"
+     sizes="(max-width: 600px) 480px, (max-width: 900px) 800px, 1200px"
+     src="medium.jpg" alt="Responsive Image">
+
+<!-- Picture element -->
+<picture>
+    <source media="(max-width: 600px)" srcset="small.jpg">
+    <source media="(max-width: 1024px)" srcset="medium.jpg">
+    <img src="large.jpg" alt="Responsive">
+</picture>
+
+<!-- Lazy loading -->
+<img src="image.jpg" loading="lazy" alt="Lazy"></img>

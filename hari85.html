@@ -1,0 +1,29 @@
+<!-- Lazy load images -->
+<img src="hero.jpg" loading="lazy">
+
+<!-- Preconnect -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<!-- Defer JS -->
+<script src="app.js" defer></script>
+
+<!-- Critical CSS inline -->
+<style>
+    /* Above-the-fold CSS */
+</style>
+
+/* CSS: Use will-change for animations */
+.animated {
+    will-change: transform, opacity;
+}
+
+/* Minimize reflows */
+// Buruk: membaca layout lalu mengubah */
+const height = el.offsetHeight; // baca
+el.style.height = "200px";       // ubah
+
+// Baik: batch reads & writes
+const height = el.offsetHeight;
+const width = el.offsetWidth;
+el.style.height = "200px";
+el.style.width = "300px";

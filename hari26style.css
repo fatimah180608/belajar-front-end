@@ -1,0 +1,17 @@
+/* block: mengambil lebar penuh, baris baru */
+div { display: block; }
+
+/* inline: sesuai konten, tidak bisa width/height */
+span { display: inline; }
+
+/* inline-block: inline tapi bisa width/height */
+.btn { display: inline-block; }
+
+/* none: elemen disembunyikan */
+.hidden { display: none; }
+
+/* flex: flexbox layout */
+.container { display: flex; }
+
+/* grid: CSS Grid layout */
+.container { display: grid; }

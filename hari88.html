@@ -1,0 +1,23 @@
+# Install Node.js terlebih dahulu
+
+# Buat project dengan Vite
+npm create vite@latest my-app -- --template vanilla
+
+# Install dependencies
+cd my-app
+npm install
+
+# Development server
+npm run dev
+
+# Build untuk production
+npm run build
+
+# Package.json scripts
+{
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}

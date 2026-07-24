@@ -1,0 +1,11 @@
+/* 3 Cara menambahkan CSS:
+   1. Inline CSS: di HTML langsung di atribut style
+   2. Internal CSS: di dalam tag <style> di HTML
+   3. External CSS: di file .css terpisah seperti ini
+*/
+
+h1 {
+    color: blue;
+    font-size: 24px;
+    text-align: center;
+}
